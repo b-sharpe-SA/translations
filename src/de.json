@@ -1392,5 +1392,9 @@
     "title": "Werben Sie Ihre Freunde!",
     "description": "Sie erhalten 30 CHF, sobald diese 4000 CHF gewechselt haben.",
     "button": "Freund einladen"
+  },
+  "get-app-info-box": {
+    "title": "Laden Sie die b·sharpe App herunter",
+    "description": "Für eine bessere Benutzererfahrung laden Sie unsere mobile App herunter."
   }
 }

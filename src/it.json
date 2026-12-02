@@ -1393,5 +1393,9 @@
     "title": "Invita i tuoi amici!",
     "description": "Ricevi 30 CHF una volta che hanno cambiato 4000 CHF.",
     "button": "Invita un amico"
+  },
+  "get-app-info-box": {
+    "title": "Scarica l'app b·sharpe",
+    "description": "Per una migliore esperienza utente, scarica la nostra app mobile."
   }
 }

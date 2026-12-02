@@ -1386,5 +1386,9 @@
     "title": "Refer your friends!",
     "description": "You receive CHF 30 once they've exchanged CHF 4,000.",
     "button": "Invite a friend"
+  },
+  "get-app-info-box": {
+    "title": "Download the b·sharpe app",
+    "description": "For a better user experience, download our mobile app."
   }
 }

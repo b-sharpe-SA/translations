@@ -1395,5 +1395,9 @@
     "title": "Parrainez vos amis!",
     "description": "Vous recevez 30 CHF une fois qu'ils ont échangé 4000 CHF.",
     "button": "Inviter un ami"
+  },
+  "get-app-info-box": {
+    "title": "Téléchargez l'application b·sharpe",
+    "description": "Pour une meilleure expérience utilisateur, téléchargez notre application mobile."
   }
 }
