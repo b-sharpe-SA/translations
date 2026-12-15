@@ -506,6 +506,10 @@
   },
   "common": {
     "transaction-type": "Tipo de transação",
+    "currency-to-send": "Moeda a enviar",
+    "amount-to-send": "Valor a enviar",
+    "currency-to-receive": "Moeda a receber",
+    "amount-to-receive": "Valor a receber",
     "buy": "Compra",
     "sell": "Venda",
     "email": "E-mail",
